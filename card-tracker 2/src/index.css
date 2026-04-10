@@ -1,0 +1,80 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0f0f0f;
+  --surface: #1a1a1a;
+  --surface2: #222222;
+  --border: rgba(255,255,255,0.08);
+  --border-hover: rgba(255,255,255,0.15);
+  --text: #f0f0f0;
+  --text-muted: #888;
+  --text-faint: #555;
+  --accent: #e8e0ff;
+  --accent-bg: rgba(232,224,255,0.08);
+  --accent-border: rgba(232,224,255,0.2);
+  --danger: #ff6b6b;
+  --danger-bg: rgba(255,107,107,0.1);
+  --warn: #f5a623;
+  --warn-bg: rgba(245,166,35,0.1);
+  --good: #5cd98a;
+  --good-bg: rgba(92,217,138,0.1);
+  --info: #60aaff;
+  --info-bg: rgba(96,170,255,0.1);
+  --radius: 10px;
+  --radius-lg: 14px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+input, select, textarea {
+  font-family: inherit;
+  font-size: 14px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  padding: 9px 12px;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.15s;
+}
+input:focus, select:focus { border-color: var(--accent-border); }
+input::placeholder { color: var(--text-faint); }
+select option { background: var(--surface2); }
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  padding: 8px 16px;
+  transition: background 0.15s, border-color 0.15s;
+}
+button:hover { background: var(--surface2); border-color: var(--border-hover); }
+
+.btn-primary {
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+  color: var(--accent);
+}
+.btn-primary:hover { background: rgba(232,224,255,0.14); }
+
+.btn-danger {
+  color: var(--danger);
+  border-color: rgba(255,107,107,0.3);
+}
+.btn-danger:hover { background: var(--danger-bg); }
+
+.btn-sm { padding: 5px 12px; font-size: 12px; }
